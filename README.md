@@ -1,5 +1,14 @@
 # Elkem Controller Hub — Dual-Engine Financial Control & Project Reporting Framework
 
+[![Live demo](https://img.shields.io/badge/Live_demo-Open_app-0284c7?style=for-the-badge)](https://frank-ellingsen.github.io/project-controlling-office/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-data__frank-0f1f2e?style=for-the-badge)](https://frank-ellingsen.github.io/datafrank.github.io/)
+
+[![Project Controlling Office: click to open the live demo](docs/portfolio-preview.png)](https://frank-ellingsen.github.io/project-controlling-office/)
+
+**At a glance:** 70.0 MNOK budget · 35.1 MNOK actual · EAC 75.4 MNOK (+5.4 MNOK overrun) · CPI 0.952 / SPI 0.944 · every material recommendation needs controller approval
+
+<sub>Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/) by Frank Ellingsen, Financial & Project Controller.</sub>
+
 > **Agentic Financial Control, Earned Value Management (EVM), and IFRS 15 Compliance Framework for Elkem ASA Technology (Fiskå, Kristiansand).**
 
 ---
