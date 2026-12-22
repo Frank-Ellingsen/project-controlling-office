@@ -9,6 +9,8 @@
 
 <sub>Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/) by Frank Ellingsen, Financial & Project Controller.</sub>
 
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Elkem ASA. Figures are for demonstration only.
+
 > **Agentic Financial Control, Earned Value Management (EVM), and IFRS 15 Compliance Framework for Elkem ASA Technology (Fiskå, Kristiansand).**
 
 ---
